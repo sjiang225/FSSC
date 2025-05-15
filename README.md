@@ -3,6 +3,8 @@
 
 This repository provides the official implementation of our NeurIPS 2025 submission. It implements a deep learning framework for simultaneous feature selection and clustering on single-cell RNA-seq data.
 
+![Model Structure](./model.jpg)
+
 ## 📂 Files
 
 - `data_sim.R` – R script to simulate synthetic scRNA-seq data.
