@@ -3,3 +3,30 @@ data_sim.R // code demo for data simulation
 run_fssc.py // main code for running the clustering
 
 Use command "bash run.sh" to run the clustering demo
+
+# FSSC: Feature Selection and Simultaneous Clustering
+
+This repository contains the code for reproducing the results in our NeurIPS 2025 submission. It implements a deep learning framework for simultaneous feature selection and clustering on single-cell RNA-seq data.
+
+---
+
+## 🔧 Dependencies
+
+The code has been tested with:
+
+- Python 3.8
+- PyTorch 1.12
+- R 4.2
+- Required Python packages: numpy, pandas, scikit-learn, torch
+- Required R packages: MASS, mclust
+
+You can install all dependencies using:
+
+```bash
+pip install -r requirements.txt
+
+
+├── data_sim.R        # R script to simulate synthetic scRNA-seq data
+├── run_fssc.py       # Main Python script to run FSSC clustering
+├── run.sh            # Shell script to execute a demo experiment
+├── README.md         # Project readme (this file)
